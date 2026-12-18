@@ -150,7 +150,7 @@ int main()
 {
     system("clear");
     
-    /* IDLE Loop */
+/* IDLE Loop */
     while(1)
         {
         /* System Zeit */
@@ -165,7 +165,7 @@ int main()
             // Minuten zerlegen
             minute_zehner = minute / 10;
             minute_einer = minute % 10;
-        /*-------------- SLOGAN -----------------------------------------------------*/
+/*-------------- SLOGAN -----------------------------------------------------*/
         for (int i = 0; i < ZEILEN; i++) {          // Zeilen
             for (int j = 0; j < 8; j++) {      // Spalten
                 printf("%c", slogan[i][j]);  // Spaltenbreite für saubere Ausrichtung
